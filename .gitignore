@@ -1,0 +1,11 @@
+__pycache__/
+.venv*/
+.cache/
+official/
+model/
+data/
+parquet/
+coco/
+artifacts/
+results/
+*.safetensors
